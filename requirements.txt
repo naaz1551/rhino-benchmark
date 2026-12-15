@@ -1,0 +1,9 @@
+opencv-contrib-python>=4.8.0,<4.12
+mediapipe==0.10.21
+scikit-image>=0.21.0
+numpy>=1.24.0,<2
+flask>=3.0.0
+requests>=2.31.0
+facenet-pytorch>=2.6.0
+pillow>=10.2.0,<10.3.0
+XlsxWriter>=3.2.0,<4

@@ -1,0 +1,11 @@
+# Extra packages for the AI inpainting backend (tier_a_rhino_inpaint_v0).
+# Install AFTER requirements.txt. For an NVIDIA GPU, install the CUDA
+# build of torch first (see https://pytorch.org/get-started/locally/),
+# otherwise the CPU build below is used (works, but is slow).
+torch==2.6.0
+torchvision==0.21.0
+diffusers>=0.30.0
+transformers>=4.40.0,<5.0
+accelerate
+safetensors
+pillow>=10.2.0,<10.3.0

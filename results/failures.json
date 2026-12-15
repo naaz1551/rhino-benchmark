@@ -1,0 +1,12 @@
+[
+  {
+    "file": "102.jpeg",
+    "stage": "simulation",
+    "error": "RuntimeError: Simulator API returned HTTP 422: no_face_detected"
+  },
+  {
+    "file": "106.jpeg",
+    "stage": "simulation",
+    "error": "RuntimeError: Simulator API returned HTTP 422: no_face_detected"
+  }
+]
